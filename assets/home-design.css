@@ -179,7 +179,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 /* вопросы */
 #faq{background:#F4F7FA;padding-block:84px!important}
-#faq .qa{max-width:860px}
+#faq .qa{max-width:none}
+#faq details summary{padding-inline:12px}
+#faq details p{max-width:860px;padding-inline:12px}
+#faq summary::after,#rates summary::after{flex:0 0 24px;text-align:center}
 #faq details{border-bottom:1px solid var(--ln)}
 #faq summary::after{color:var(--or)}
 #faq details[open] summary{color:var(--nv2)}
@@ -248,7 +251,10 @@ html:has(dialog.lb[open]){overflow:hidden}
 
 .about-photo{margin:0;border:1px solid #01e7ca55;background:var(--nv0);padding:10px;align-self:start;max-width:480px;justify-self:center;width:100%}
 .about-photo img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;object-position:top}
-@media(max-width:1020px){.about-photo{max-width:380px;justify-self:start}}
+@media(max-width:1020px){
+ .about-photo{max-width:380px;justify-self:center}
+ .about-photo img{aspect-ratio:4/5;object-position:center 22%}
+}
 
 /* ===== Тёмная тема: серо-синие полосы, карточки молочные ===== */
 :root{--milk:#F1EDE2;--milk2:#F8F5EC;--g1:#12151E;--g2:#181C28;--soft:#b9c3d4}
