@@ -351,6 +351,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 <link rel="stylesheet" href="assets/stories.css">
 <link rel="stylesheet" href="assets/home-design.css">
 <link rel="stylesheet" href="assets/plan.css">
+<link rel="stylesheet" href="assets/rooms.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
@@ -649,6 +650,15 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
    <div><b>Запас по мощности</b>Нагрузка распределена по группам с запасом.</div>
    <div><b>Согласование по ходу</b>Решения на объекте обсуждаем с вами, а не ставим перед фактом.</div>
   </div>
+ </div>
+</section>
+<section id="rooms">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow">Электрика по комнатам</div><h2 style="margin-top:16px">Что можно сделать в каждой комнате</h2></div>
+   <p>Выберите комнату и нажмите на точку: покажем, что входит в работу, и сколько она стоит по прайсу.</p>
+  </div>
+  <div id="rooms-app"><noscript><p>Работы по комнатам и расценки смотрите в <a href="#price">прайсе ниже</a> или в <a href="#calc">калькуляторе</a>.</p></noscript></div>
  </div>
 </section>
 <section id="price" style="padding-top:0">
@@ -967,5 +977,6 @@ var p=v.play();if(p&&p.catch)p.catch(function(){});})();
 <script src="assets/request.js"></script>
 <script src="assets/home-design.js"></script>
 <script src="assets/plan.js"></script>
+<script src="assets/rooms.js"></script>
 </body>
 </html>
