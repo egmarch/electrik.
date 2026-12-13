@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Денис · План привлечения заказов</title>
+<style>
+@font-face{font-family:M;src:url(../assets/font/m.ttf);font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#f3f3ee;color:#141718;font:16px/1.5 M,Arial,sans-serif}
+main{max-width:880px;margin:auto;padding:28px 16px 70px}
+header{background:#141718;color:white;border-radius:22px;padding:clamp(22px,5vw,46px)}
+small{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#ffd84d}
+h1{font-size:clamp(31px,6vw,54px);line-height:1.08;letter-spacing:-.04em;margin:24px 0 12px}
+header p{color:#d4d8da;max-width:600px;margin:0 0 32px}
+progress{display:block;width:100%;height:9px;border:none;border-radius:8px;overflow:hidden;background:#393d40;accent-color:#ffd84d;margin-top:10px}
+progress::-webkit-progress-bar{background:#393d40}progress::-webkit-progress-value{background:#ffd84d}
+nav,h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav{margin:20px 0}button{font:inherit;font-weight:700;font-size:14px;color:inherit;background:white;border:1px solid #d5d8d6;padding:11px 16px;border-radius:30px;cursor:pointer}
+button[aria-pressed=true]{background:#145ce2;color:white;border-color:transparent}
+section{background:white;border-radius:18px;margin:16px 0;padding:8px clamp(16px,4vw,32px)}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.025em;margin:18px 0}
+em{color:#145ce2;font:700 14px M,Arial}h2 span{margin-left:auto;font-size:14px;color:#58605e}
+label{display:flex;gap:14px;padding:18px 0;border-top:1px solid #eee;cursor:pointer}
+input{width:23px;height:23px;flex:none;margin:1px 0;accent-color:#145ce2}
+input:checked+div b{text-decoration:line-through;color:#68716f}
+label p,footer{font-size:14px;color:#535d5a;margin:5px 0 0}
+details{padding:16px;background:#fff2ba;border-radius:12px;margin:10px 0}summary{cursor:pointer;font-weight:700}
+[hidden]{display:none}footer{margin-top:24px}
+@media print{nav,footer{display:none}main,header{padding:0}header,header p,small{color:black}label,details{break-inside:avoid}details>*{display:block}}
+</style>
+<main>
+<header><small>ДЕНИС АРТЕМЕНКО / НОВОСИБИРСК</small>
+<h1>Заказы на электромонтаж</h1>
+<p>План на первые 30 дней после запуска сайта. Начни с рекомендаций и Авито. Цель месяца — выяснить, откуда приходят прибыльные заказы на монтаж всей квартиры.</p>
+<strong id="score" aria-live="polite"></strong>
+<progress value="0" aria-label="Выполнено задач"></progress></header>
+<nav><button id="all" aria-pressed="true">Все задачи</button><button id="todo" aria-pressed="false">Осталось</button><button id="print">Печать</button></nav>
+<div id="list"></div>
+<p id="done" hidden>Все задачи выполнены. Сверь результаты и запланируй следующий месяц.</p>
+<h2>Тексты для переписки</h2>
+<details><summary>Попросить отзыв и рекомендацию</summary><p>Здравствуйте! Это Денис, я делал у вас электрику. Как всё работает после ремонта? Буду благодарен, если напишете пару слов о работе и о том, как прошла сдача. Если кто-то из соседей ищет мастера, можно передать мой номер и сайт электрик-54.рф. Спасибо!</p></details>
+<details><summary>Ответить на вопрос «Сколько стоит?»</summary><p>Здравствуйте! Подскажите, в каком районе квартира, какая площадь и когда хотите начать монтаж? Это новостройка или меняем старую проводку? Можно прислать план от застройщика или фото планировки. Предварительно посчитаю работу бесплатно. Если понадобится выезд по городу, он стоит 1 500 ₽.</p></details>
+<details><summary>Предложить сотрудничество дизайнеру</summary><p>Здравствуйте! Меня зовут Денис Артеменко. Занимаюсь электромонтажом квартир в Новосибирске, работаю по дизайн-проектам. Могу показать примеры монтажа и смету по похожей квартире. Вам сейчас нужен подрядчик на ближайшие объекты?</p></details>
+<footer id="note">Отметки сохраняются только в этом браузере на этом устройстве. Страница доступна по ссылке. Данные клиентов здесь не храни.</footer>
+</main>
+<script>
+const groups=[
+['Дни 1–3 · Подготовка',[
+['slots','Определи, сколько квартир возьмёшь','Запиши свободные даты бригады, районы выезда и минимальную выгодную стоимость работ.'],
+['check','Пройди путь клиента с телефона','Открой сайт, рассчитай знакомую квартиру и сравни с фактической сметой. Проверь звонок и оба мессенджера. До рекламы исправь расхождения.'],
+['cases','Подготовь три примера квартир','Для каждого объекта укажи площадь, задачу, срок, цену работ и материалов отдельно. Возьми реальные фото с разрешения владельца. Убери адрес и личные данные.'],
+['log','Заведи закрытую таблицу обращений','Записывай дату, источник, объект, планируемый старт, сумму сметы, статус и дату следующего контакта. При звонке спрашивай, кто тебя порекомендовал.'],
+['track','Проверь аналитику с разработчиком','Настройте цели на звонок, переход в мессенджер и отправку расчёта. Проверьте тестовые события. Реальные обращения считай отдельно от кликов.']]],
+['Дни 4–7 · Рекомендации и Авито',[
+['reviews','Свяжись с пятью бывшими заказчиками','Уточни, всё ли работает. Если есть замечания, сначала реши их. Попроси честный отзыв и разрешение показать его на сайте. Шаблон есть внизу.'],
+['avito','Обнови объявление на Авито','Заголовок — «Электромонтаж квартир под ключ в Новосибирске». На обложку поставь своё фото на объекте. В начале покажи стоимость конкретной квартиры, срок и состав работ.'],
+['baseline','Запиши исходные показатели Авито','Сохрани просмотры, обращения, расходы и заказы за предыдущие 7 дней. Через неделю сравни с результатами обновлённого объявления.'],
+['reply','Подготовь быстрый ответ','Сохрани второй шаблон ниже. После отправки сметы договорись, когда удобно созвониться и обсудить вопросы.']]],
+['Неделя 2 · Новостройки и партнёры',[
+['houses','Выбери три ЖК в удобных районах','Начни с домов, где уже работал. Попроси довольного заказчика поделиться примером работ в чате дома, если правила это разрешают.'],
+['post','Собери один полезный разбор квартиры','Покажи планировку, фото, стоимость и решение бытовой задачи. Например, как разместили розетки до заказа кухни. Заверши предложением прислать похожий план.'],
+['pros','Найди десять потенциальных партнёров','Составь список местных дизайнеров, прорабов и ремонтных бригад. Начни со знакомых. Подготовь для них ссылку на объект и обезличенную смету.'],
+['meet','Обсуди сотрудничество с тремя партнёрами','Выясни, когда им нужен электрик и как они принимают скрытые работы. Договорись о расчёте ближайшего проекта.'],
+['profile','Проверь профиль в Яндекс Бизнесе','Обнови телефон, сайт, услуги и фотографии. Если принимающего клиентов офиса нет, выбери онлайн-компанию и укажи территорию работы.']]],
+['Неделя 3 · Тест рекламы',[
+['limit','Установи предел расходов','Из цены работ вычти оплату бригады, свой труд, транспорт, налоги и прочие расходы. Определи, сколько из остатка готов потратить на заказ. Заранее задай общий лимит теста.'],
+['test','Выбери один платный канал','Если Авито уже даёт подходящие обращения, протестируй продвижение объявления. Иначе попробуй поиск Яндекса по фразе «электромонтаж квартиры под ключ Новосибирск». При полной загрузке отложи платный тест.'],
+['quality','Проверь качество заявок','Отметь отдельно тех, кому нужен монтаж всей квартиры и подходят сроки. В поисковой рекламе исключи запросы про вакансии, обучение и мелкий ремонт, если такие работы не берёшь.']]],
+['Неделя 4 · Итоги',[
+['follow','Вернись к открытым сметам','В согласованный день уточни, есть ли вопросы по цене или составу работ. Если клиент отказался, запиши причину.'],
+['cost','Сравни источники заказов','По каждому источнику посчитай обращения, подходящие объекты, сметы и заключённые договоры. Расходы на канал раздели на число договоров. Если договоров нет, запиши расходы и проверь незакрытые сметы.'],
+['next','Распредели время и бюджет на следующий месяц','Сравни прибыль после рекламы на день работы бригады. Оставь время на рекомендации и партнёров. Увеличивай расходы только там, где есть выгодные заказы и свободные даты.']]]
+];
+const $=s=>document.querySelector(s), key='denis-plan-v1';
+let pending=false,state={};
+function warn(){ $('#note').textContent='Браузер не смог сохранить или прочитать отметки. Перед закрытием страницы сохрани результат через печать.' }
+try{state=JSON.parse(localStorage.getItem(key))||{}}catch{warn()}
+for(const [i,[name,tasks]] of groups.entries()){
+ const section=document.createElement('section');
+ section.innerHTML='<h2><em>0'+(i+1)+'</em>'+name+'<span></span></h2>'+tasks.map(([id,title,info])=>'<label><input type="checkbox" id="'+id+'" '+(state[id]?'checked':'')+'><div><b>'+title+'</b><p>'+info+'</p></div></label>').join('');
+ $('#list').append(section);
+}
+const boxes=[...document.querySelectorAll('input')];
+function render(){
+ const count=boxes.filter(b=>b.checked).length;
+ $('progress').max=boxes.length; $('progress').value=count;
+ $('#score').textContent='Выполнено '+count+' из '+boxes.length;
+ $('#todo').textContent='Осталось · '+(boxes.length-count);
+ $('#all').setAttribute('aria-pressed',!pending);$('#todo').setAttribute('aria-pressed',pending);
+ $('#done').hidden=count!==boxes.length;
+ for(const b of boxes)b.parentElement.hidden=pending&&b.checked;
+ for(const s of document.querySelectorAll('section')){
+ const n=s.querySelectorAll(':checked').length,total=s.querySelectorAll('input').length;
+ s.querySelector('span').textContent=n+' / '+total;s.hidden=pending&&n===total;
+ }
+}
+$('#list').onchange=()=>{render();try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(boxes.map(b=>[b.id,b.checked]))))}catch{warn()}};
+$('#all').onclick=()=>{pending=false;render()};
+$('#todo').onclick=()=>{pending=true;render()};
+$('#print').onclick=()=>window.print();
+render();
+</script>
+</html>
