@@ -192,3 +192,41 @@ table{font-variant-numeric:tabular-nums}
  .interior footer .footer-home{width:100%}
 }
 @media(prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}}
+
+/* ===== Тёмная тема: серо-синий фон, карточки молочные ===== */
+:root{--milk:#F1EDE2;--milk2:#F8F5EC;--g1:#12151E;--soft:#b9c3d4}
+body.interior{background:var(--g1);color:#e6eaf2;--ln:#ffffff26}
+.crumb{color:var(--soft)}.crumb a{color:var(--tl)}
+.kicker{color:var(--tl)}
+.interior h1,.interior h2{color:#fff}
+.interior main p a,.interior .next a,.interior .more-guides a,.story-head a,.review-actions a:last-child{color:var(--tl)}
+.interior-lead{border:1px solid #01e7ca33}
+.chapter,.interior.article main>h2{border-top-color:#ffffff55}
+.related{border-top-color:#ffffff26}
+.next a{border-color:#fff;color:#fff!important}
+.next a:first-child{background:var(--tl);border-color:var(--tl);color:var(--nv0)!important}
+.next a:hover,.next a:first-child:hover{background:#fff;border-color:#fff;color:var(--nv0)!important}
+.interior footer{border:1px solid #ffffff1a}
+.rate-info p,.chapters p,.chapter p{color:#d6dfec}
+/* молочные карточки */
+.blueprint,.interior aside,.rates,#compare,#kit,.room-list,.partner-note,.contents,.interior .measure,.sheet,.related a,.story,.opinions-page .opinion{background:var(--milk);color:var(--nv0);--ln:#00205B26}
+.blueprint h2,.interior aside strong,.rates h2,#compare h2,#kit h2,.room-list h2,.partner-note h2,.sheet h2,.sheet h3,.story h3,.opinion b{color:var(--nv0)}
+.blueprint a,.interior aside a,#compare a,#kit a,.room-list a,.partner-note a,.sheet a,.interior .measure a,.room-actions a{color:var(--nv2)}
+.rates{border-top-color:var(--tl)}
+.rates a:not(.action){color:var(--nv0)}
+.rates a:not(.action):hover{background:var(--nv0);color:#fff}
+.related a{color:var(--nv1)}
+.related a:hover{background:var(--nv0);color:var(--tl)}
+.story:first-child,.opinions-page .opinion:nth-child(7n+1){background:var(--nv0);color:#fff}
+.story:first-child h3{color:#fff}
+.story-body p{color:#3a4a63}.story:first-child .story-body p{color:#cfe0f5}
+#compare input,#variant,.kit-option,#kit .kit-option select,.partner-note input,.partner-note select{background:var(--milk2)}
+#compare input:placeholder-shown{background:repeating-linear-gradient(135deg,var(--milk2) 0 6px,#ece7da 6px 12px)}
+.kit-option[data-choice=main]{background:#dcefe6}
+.kit-option[data-choice=extra]{background:#fbe6d9}
+.contents a{color:var(--nv0)}
+.contents a:hover,.contents a.on{color:var(--nv2)}
+.interior .measure tbody tr:last-child{background:#dcefe6}
+.room-list label:has(:checked){background:#dcefe6}
+.opinions-page .opinion small{color:#4a5870}.opinions-page .opinion:nth-child(7n+1) small{color:#9fb4d1}
+.blueprint .kicker,.sheet .kicker,.partner-note .kicker,#kit .kicker,#compare .kicker{color:var(--nv2)}

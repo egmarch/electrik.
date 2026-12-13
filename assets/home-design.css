@@ -249,3 +249,57 @@ html:has(dialog.lb[open]){overflow:hidden}
 .about-photo{margin:0;border:1px solid #01e7ca55;background:var(--nv0);padding:10px;align-self:start;max-width:480px;justify-self:center;width:100%}
 .about-photo img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;object-position:top}
 @media(max-width:1020px){.about-photo{max-width:380px;justify-self:start}}
+
+/* ===== Тёмная тема: серо-синие полосы, карточки молочные ===== */
+:root{--milk:#F1EDE2;--milk2:#F8F5EC;--g1:#12151E;--g2:#181C28;--soft:#b9c3d4}
+#from,#calc,#guides,#process,#reviews,#services,#price,#faq{--ln:#ffffff26;color:#e6eaf2}
+#from,#guides,#price{background-color:var(--g1)}
+#reviews,#services,#process,#faq{background:var(--g2)}
+#calc{background:var(--g1)}
+#from{background-image:linear-gradient(#01e7ca0a 1px,transparent 1px),linear-gradient(90deg,#01e7ca0a 1px,transparent 1px)}
+#from,#calc,#guides,#process,#reviews,#services,#price,#faq{border-top:1px solid #ffffff10}
+main>section#from h2,main>section#calc h2,main>section#guides h2,main>section#process h2,main>section#reviews h2,main>section#services h2,main>section#price h2,main>section#faq h2,#services h3,#process h3,#price h3,#faq summary,#guides .story-head h2{color:#fff}
+main>section#from .eyebrow,main>section#calc .eyebrow,main>section#guides .eyebrow,main>section#process .eyebrow,main>section#reviews .eyebrow,main>section#services .eyebrow,main>section#price .eyebrow,main>section#faq .eyebrow{color:var(--tl)}
+main>section:not(.hero) .sec-head p,main>section:not(.hero) .note,#from p,#process p,#services p,#price p,#faq p,#guides .story-head p{color:var(--soft)}
+.calc-choices .brief-link,.brief-link,#guides .story-head a,.more-guides a,.qa p a,#matches,#reviews .review-actions a:last-child,#rates details summary::after,#faq details[open] summary,#process .gets b,#price .pcard .k{color:var(--tl)}
+#from .fp-next,#from .fp-next:hover{color:var(--nv0)}
+/* карточки: молочные */
+#from .fp{background:var(--milk);border-color:#ffffff22}
+#from .fp-menu,#from .fromgrid a{background:var(--milk)}
+#from .fromgrid a[aria-pressed=true]{background:#dcefe6}
+#from .fromgrid a:hover{background:#e8efe2}
+#reviews .opinion{background:var(--milk);color:var(--nv0)}
+#reviews .opinion:first-child{background:var(--nv0);color:#fff}
+#reviews .opinion small{color:#4a5870}
+#reviews .opinion:first-child small{color:#9fb4d1}
+#calc .calc{background:var(--milk);color:var(--nv0);--ln:#00205B26}
+#calc .calc .note,#calc .calc p{color:#3a4a63}
+#calc input[type=number],#calc select,#calc .chip{background:var(--milk2)}
+#calc .chip:has(input:checked){background:#dcefe6}
+#calc .total{color:#fff}
+#calc .total p,#calc .total small{color:#b9c8e0}
+#services .directory{border-top-color:#ffffff55}
+#services .directory a{background:transparent;color:#fff}
+#services .directory a:hover{background:var(--tl);color:var(--nv0)}
+#services .card{color:#e6eaf2}
+#services .card:hover{background:#ffffff0d}
+#services .card svg{stroke:var(--tl)}
+#guides .story{background:var(--milk);color:var(--nv0);border-color:#ffffff22}
+#guides .story:first-child{background:var(--nv0);color:#fff}
+#guides .story:first-child p{color:#cfe0f5}
+#process .steps{border-top-color:#ffffff55}
+#process .steps li{color:#d6dfec}
+#price .price-grid{border-top-color:#ffffff55}
+#price .pcard b{color:#fff}
+.price-find label{color:#fff}
+#lookup{background:var(--milk2);color:var(--nv0);border-color:var(--tl)}
+#rates{border-top-color:#ffffff55}
+#rates details summary{color:#fff}
+#rates details[open]{background:#ffffff0c}
+#rates table td{color:#e6eaf2}
+#rates table td:last-child{color:#fff}
+#rates table td:nth-child(2){color:var(--soft)}
+#rates table tbody tr:nth-child(even){background:#ffffff08}
+#faq details[open] summary{color:var(--tl)}
+#process .gets div,#process .gets div span,#process .gets div p,#process .gets div small{color:var(--soft)}
+#process .gets b{color:var(--tl)}
