@@ -328,6 +328,21 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 .fromgrid span{font-size:14px;color:#5b615f}.fromgrid b{font-size:22px;letter-spacing:-.01em}
 .total .plan{font-size:14px;color:#A8ADAA;margin:18px 0 12px}.fl-area{display:none}.fl-area.on{display:block}
 @media(max-width:900px){.fromgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cases-stat{display:flex;align-items:baseline;gap:14px;margin:34px 0 22px;flex-wrap:wrap}
+.cases-stat b{font-size:clamp(44px,6vw,72px);letter-spacing:-.05em;line-height:1;color:var(--c)}
+.cases-stat span{font-size:18px;font-weight:700;color:#d4d8da}
+.mq{overflow:hidden;margin:0 calc(50% - 50vw);padding:7px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mq-track{display:flex;width:max-content;gap:14px;animation:mq 95s linear infinite}
+.mq.b .mq-track{animation-direction:reverse;animation-duration:120s}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-dup{display:contents}
+.mq .shot.t{flex:none;height:300px;border-radius:16px}
+.mq .shot.t img{height:100%;width:auto;display:block;max-width:none}
+.mq.b .shot.t{height:240px}
+.shot .ai{position:absolute;top:10px;right:10px;font:700 10px/1 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#cfe8f1;background:#0e1011b0;border:1px solid #4cc9f044;border-radius:20px;padding:5px 8px;z-index:2}
+@keyframes mq{to{transform:translateX(calc(-50% - 7px))}}
+@media(max-width:760px){.mq .shot.t{height:220px}.mq.b .shot.t{height:180px}}
+@media(prefers-reduced-motion:reduce){.mq{overflow-x:auto;margin:0}.mq-track{animation:none!important}.mq-dup{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -477,28 +492,17 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
  <div class="wrap">
   <div class="sec-head">
    <div><div class="eyebrow">Объекты</div><h2 style="margin-top:16px">Как это выглядит<br>в работе</h2></div>
-   <p>Ранее — Сбербанк и ТЦ «Аллея» на Сахалине, от вводного устройства до светильников. Сейчас основной профиль — квартиры по дизайн-проекту.</p>
+   <p>Успешно сделано более 200 квартир. Ранее — Сбербанк и ТЦ «Аллея» на Сахалине, от вводного устройства до светильников. Сейчас основной профиль — квартиры по дизайн-проекту.</p>
   </div>
-  <div class="gal">
-   <figure class="shot big"><img src="assets/img/flat.webp" alt="Кабельные трассы в штробах на стене квартиры" width="720" height="960" loading="lazy"><figcaption>Трассы кабеля в штробах</figcaption></figure>
-   <figure class="shot vert"><img src="assets/img/shield.webp" alt="Собранный электрощит с автоматами и УЗО, линии промаркированы" width="720" height="960" loading="lazy"><figcaption>Щит: группы, УЗО, реле</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/ceiling.webp" alt="Кабельные трассы под потолком" width="640" height="853" loading="lazy"><figcaption>Трассы под потолком</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/panel2.webp" alt="Электрощит в нише стены" width="640" height="853" loading="lazy"><figcaption>Щит в нише</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/ceiling2.webp" alt="Проводка и распределительная коробка на потолке" width="640" height="853" loading="lazy"><figcaption>Коробки и датчики</figcaption></figure>
+  <div class="cases-stat"><b data-count="200" data-suf="+">200+</b><span>квартир сделано успешно</span></div>
+  <div class="mq a"><div class="mq-track"><figure class="shot t"><img src="assets/img/flat.webp" alt="Кабельные трассы в штробах на стене квартиры" width="720" height="960" loading="lazy" decoding="async"><figcaption>Трассы кабеля в штробах</figcaption></figure><figure class="shot t"><img src="assets/img/shield.webp" alt="Собранный электрощит с автоматами и УЗО" width="720" height="960" loading="lazy" decoding="async"><figcaption>Щит: группы, УЗО, реле</figcaption></figure><figure class="shot t"><img src="assets/img/c-2.webp" alt="Черновой монтаж: кабельные трассы на потолке квартиры в новостройке" width="1146" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Черновой монтаж в новостройке</figcaption></figure><figure class="shot t"><img src="assets/img/ceiling.webp" alt="Кабельные трассы под потолком" width="640" height="853" loading="lazy" decoding="async"><figcaption>Трассы под потолком</figcaption></figure><figure class="shot t"><img src="assets/img/c-4.webp" alt="Электрощит с маркировкой линий" width="640" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Щит с маркировкой линий</figcaption></figure><figure class="shot t"><img src="assets/img/panel2.webp" alt="Электрощит в нише стены" width="640" height="853" loading="lazy" decoding="async"><figcaption>Щит в нише</figcaption></figure><figure class="shot t"><img src="assets/img/ceiling2.webp" alt="Проводка и распределительная коробка на потолке" width="640" height="853" loading="lazy" decoding="async"><figcaption>Коробки и датчики</figcaption></figure><figure class="shot t"><img src="assets/img/c-1.webp" alt="Кабель-канал и плинтус в чистовой отделке" width="858" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Кабель-канал в чистовой</figcaption></figure><span class="mq-dup" aria-hidden="true"><figure class="shot t"><img src="assets/img/flat.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></figure><figure class="shot t"><img src="assets/img/shield.webp" alt="" width="720" height="960" loading="lazy" decoding="async"></figure><figure class="shot t"><img src="assets/img/c-2.webp" alt="" width="1146" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/ceiling.webp" alt="" width="640" height="853" loading="lazy" decoding="async"></figure><figure class="shot t"><img src="assets/img/c-4.webp" alt="" width="640" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/panel2.webp" alt="" width="640" height="853" loading="lazy" decoding="async"></figure><figure class="shot t"><img src="assets/img/ceiling2.webp" alt="" width="640" height="853" loading="lazy" decoding="async"></figure><figure class="shot t"><img src="assets/img/c-1.webp" alt="" width="858" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure></span></div></div>
+  <div class="mq b"><div class="mq-track"><figure class="shot t"><img src="assets/img/il-wood.webp" alt="Скрытая проводка в деревянном доме" width="900" height="1613" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Скрытая проводка в деревянном доме</figcaption></figure><figure class="shot t"><img src="assets/img/il-light.webp" alt="Современная подсветка" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Подсветка и треки</figcaption></figure><figure class="shot t"><img src="assets/img/c-5.webp" alt="Кабельные трассы на потолке квартиры" width="640" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Трассы по потолку</figcaption></figure><figure class="shot t"><img src="assets/img/c-3.webp" alt="Гофротрубы на бетонной стене" width="516" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Гофротрубы по бетону</figcaption></figure><figure class="shot t"><img src="assets/img/il-outdoor.webp" alt="Наружное освещение дома" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Наружное освещение</figcaption></figure><figure class="shot t"><img src="assets/img/il-finish.webp" alt="Чистовая отделка: розетки и светильники" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Чистовая: розетки, люстры</figcaption></figure><figure class="shot t"><img src="assets/img/il-warehouse.webp" alt="Кабельные трассы на складе" width="1000" height="558" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Кабельные трассы: склады и коммерция</figcaption></figure><figure class="shot t"><img src="assets/img/il-switches.webp" alt="Выключатели" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i><figcaption>Выключатели</figcaption></figure><span class="mq-dup" aria-hidden="true"><figure class="shot t"><img src="assets/img/il-wood.webp" alt="" width="900" height="1613" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/il-light.webp" alt="" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/c-5.webp" alt="" width="640" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/c-3.webp" alt="" width="516" height="640" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/il-outdoor.webp" alt="" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/il-finish.webp" alt="" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/il-warehouse.webp" alt="" width="1000" height="558" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure><figure class="shot t"><img src="assets/img/il-switches.webp" alt="" width="900" height="900" loading="lazy" decoding="async"><i class="ai">иллюстрация</i></figure></span></div></div>
+  <p class="il-note">Часть изображений — иллюстрации, созданные нейросетью (отмечены), это не фото конкретных объектов.</p>
+  <div class="gal gal2">
    <div class="video-card">
     <video controls preload="none" playsinline poster="assets/video/poster.webp" width="720" height="1280"><source src="assets/video/obj.mp4" type="video/mp4"></video>
     <div class="vt"><b>Видео с объекта</b><p>Черновой монтаж и собранный щит: как выглядит работа до чистовой отделки.</p></div>
    </div>
-  </div>
-  <p class="il-note">Иллюстрации к видам работ созданы нейросетью — это не фото конкретных объектов.</p>
-  <div class="gal gal2">
-   <figure class="shot big"><img src="assets/img/il-wood.webp" alt="Скрытая проводка в деревянном доме" width="900" height="900" loading="lazy"><figcaption>Скрытая проводка в деревянном доме</figcaption></figure>
-   <figure class="shot big"><img src="assets/img/il-sockets.webp" alt="Ряд розеток и выключателей на одной высоте" width="900" height="900" loading="lazy"><figcaption>Розетки и выключатели по уровню</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/il-switches.webp" alt="Выключатели" width="900" height="900" loading="lazy"><figcaption>Выключатели</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/il-finish.webp" alt="Чистовая отделка: розетки и светильники" width="900" height="900" loading="lazy"><figcaption>Чистовая: розетки, люстры</figcaption></figure>
-   <figure class="shot sm"><img src="assets/img/il-light.webp" alt="Современная подсветка" width="900" height="900" loading="lazy"><figcaption>Подсветка и треки</figcaption></figure>
-   <figure class="shot big"><img src="assets/img/il-outdoor.webp" alt="Наружное освещение дома" width="900" height="900" loading="lazy"><figcaption>Наружное освещение</figcaption></figure>
-   <figure class="shot big"><img src="assets/img/il-warehouse.webp" alt="Кабельные трассы на складе" width="1000" height="560" loading="lazy"><figcaption>Кабельные трассы: склады и коммерция</figcaption></figure>
   </div>
  </div>
 </section>
@@ -861,7 +865,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
  }
  if(RM||!('IntersectionObserver' in window))return;
  document.documentElement.classList.add('js');
- var sel='.sec-head,.ref,.house,.card,.shot,.video-card,.steps li,.gets div,.pcard,.calc,.about .grid>*,.qa details,.cta .grid>*';
+ var sel='.sec-head,.ref,.house,.card,.video-card,.steps li,.gets div,.pcard,.calc,.about .grid>*,.qa details,.cta .grid>*';
  var list=[].slice.call(document.querySelectorAll(sel));
  list.forEach(function(n,i){n.classList.add('rv');var sib=n.parentNode?[].indexOf.call(n.parentNode.children,n):0;n.style.setProperty('--d',(Math.min(sib,5)*0.08)+'s');});
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
