@@ -107,7 +107,7 @@ body.interior{background:var(--paper);color:var(--nv0);font:500 18px/1.65 M,syst
 .kit-option[data-choice=skip]{color:#5b6b83}
 #kit .kit-option select,#kit [data-choice=main] select,#kit [data-choice=extra] select{background:#fff;color:var(--nv0);border:2px solid #9fb0c8;border-radius:4px;min-height:46px;font-weight:700}
 .kit-total{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding:18px 22px;background:var(--nv0);border-radius:4px;color:#fff}
-.kit-total output{font-weight:800;font-size:18px;color:var(--tl)}
+.kit-total output{font-weight:800;font-size:18px;color:var(--tl);background:transparent;padding:0}
 .kit-total .action{margin:0}
 
 /* памятка новосёла */
