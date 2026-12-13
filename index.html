@@ -312,6 +312,12 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 .house li{font:700 12px ui-monospace,Consolas,monospace;letter-spacing:.08em;border:1px solid #4cc9f055;border-radius:30px;padding:7px 13px;color:#C7F1FF}
 @media(max-width:1020px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}.house{grid-template-columns:minmax(0,1fr);padding:24px}}
 @media(max-width:760px){.refs{gap:10px}.ref{padding:18px 16px;min-height:130px}}
+.hero-bg{position:absolute;inset:0;z-index:0;background:#0E1011 url(assets/video/bg-h.webp) center/cover no-repeat}
+.hero-bg video{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.hero-bg.on video{opacity:.75}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0E1011f2 0%,#0E1011cc 40%,#0E101140 100%)}
+@media(max-width:760px){.hero-bg{background-image:url(assets/video/bg-v.webp)}.hero-bg:after{background:linear-gradient(180deg,#0E1011ee,#0E101199 60%,#0E1011cc)}}
+.hero .wrap{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -342,6 +348,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 
 <main id="main">
 <section class="hero" id="top">
+ <div class="hero-bg" aria-hidden="true"><video muted loop playsinline preload="metadata" tabindex="-1"></video></div>
  <div class="wrap">
   <div class="hero-copy">
    <div class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Новосибирск и область</div>
@@ -820,6 +827,14 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
   (function st(t){var k=Math.min(1,(t-t0)/1200);n.textContent=Math.round(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(st);})(t0);});},{threshold:.6});
  [].forEach.call(document.querySelectorAll('[data-count]'),function(n){co.observe(n);});
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.hero-bg');if(!b)return;var v=b.firstChild&&b.querySelector('video');
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;
+v.src=matchMedia('(max-width:760px)').matches?'assets/video/bg-v.mp4':'assets/video/bg-h.mp4';
+v.addEventListener('playing',function(){b.classList.add('on')});
+var p=v.play();if(p&&p.catch)p.catch(function(){});})();
 </script>
 </body>
 </html>
