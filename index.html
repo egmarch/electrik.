@@ -349,6 +349,8 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 <link rel="stylesheet" href="assets/opinions.css">
 <link rel="stylesheet" href="assets/request.css">
 <link rel="stylesheet" href="assets/stories.css">
+<link rel="stylesheet" href="assets/home-design.css">
+<link rel="stylesheet" href="assets/plan.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
@@ -428,24 +430,37 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 <p>Посмотрите, как проложены трассы до отделки и как устроен щит. На видео показываем черновой монтаж на объекте.</p>
   </div>
 
-<div class="real"><figure class="shot t"><img src="assets/img/flat.webp" alt="Кабельные трассы в штробах на стене квартиры" width="720" height="960" loading="lazy" decoding="async"><figcaption>Трассы кабеля в штробах</figcaption></figure>
+<div class="work-grid"><div class="real"><figure class="shot t"><img src="assets/img/flat.webp" alt="Кабельные трассы в штробах на стене квартиры" width="720" height="960" loading="lazy" decoding="async"><figcaption>Трассы кабеля в штробах</figcaption></figure>
 <figure class="shot t"><img src="assets/img/shield.webp" alt="Собранный электрощит с автоматами и УЗО" width="720" height="960" loading="lazy" decoding="async"><figcaption>Щит: группы, УЗО, реле</figcaption></figure>
 <figure class="shot t"><img src="assets/img/ceiling.webp" alt="Кабельные трассы под потолком" width="640" height="853" loading="lazy" decoding="async"><figcaption>Трассы под потолком</figcaption></figure>
 <figure class="shot t"><img src="assets/img/panel2.webp" alt="Электрощит в нише стены" width="640" height="853" loading="lazy" decoding="async"><figcaption>Щит в нише</figcaption></figure>
 <figure class="shot t"><img src="assets/img/ceiling2.webp" alt="Проводка и распределительная коробка на потолке" width="640" height="853" loading="lazy" decoding="async"><figcaption>Коробки и датчики</figcaption></figure></div>
 
-  <p class="coming"><a href="stoimost/">Сколько стоит монтаж в квартире →</a></p>
+
   <div class="gal gal2">
    <div class="video-card">
     <video aria-label="Черновой монтаж и собранный щит в квартире" controls preload="none" playsinline poster="assets/video/poster.webp" width="720" height="1280"><source src="assets/video/obj.mp4" type="video/mp4"></video>
     <div class="vt"><b>Видео с объекта</b><p>Черновой монтаж и собранный щит: как выглядит работа до чистовой отделки.</p></div>
    </div>
-  </div>
+  </div></div>
+  <p class="coming"><a href="stoimost/">Сколько стоит монтаж в квартире →</a></p>
  </div>
 </section>
 <section class="about" id="about">
  <div class="wrap grid">
-<div class="team-slot"><span aria-hidden="true">ДА</span><strong>Бригада Дениса Артеменко</strong><small>Новосибирск и область · Работа по плану квартиры и дизайн-проекту</small></div>
+<figure class="detail-plan">
+ <figcaption>Фрагмент плана <span>Спальня / 01</span></figcaption>
+ <svg viewBox="0 0 460 365" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+ <path d="M0 180H205Q218 180 218 193V330H0M0 242H186V330M0 264H186M0 196H146Q176 196 176 242M0 279H186M251 242H397V316H251ZM251 279H397M263 316V330M385 316V330M0 330H460"/>
+ <path d="M320 58H354V77H320ZM337 77V90M304 129L318 90H356L370 129ZM337 129V142"/>
+ <path stroke="#01E7CA" stroke-dasharray="4 6" d="M324 155V350M251 330V358M397 330V358M251 347H397M303 201H425M416 201V330M405 330H425"/>
+ <path stroke="#01E7CA" class="trace" d="M420 0V68H354M420 68V181H324V201"/>
+ <g stroke="#01E7CA" fill="#000131"><rect x="291" y="185" width="66" height="32" rx="4"/><circle cx="308" cy="201" r="11"/><circle cx="340" cy="201" r="11"/></g>
+ <path stroke="#01E7CA" stroke-width="4" stroke-linecap="round" d="M304 201h.1M312 201h.1M336 201h.1M344 201h.1"/>
+ <circle class="node" cx="420" cy="68" r="6" fill="#F54801" stroke="none"/>
+ </svg>
+ <p>Положение розеток привязываем к мебели ещё до монтажа.</p>
+</figure>
   <div>
 <div class="eyebrow" style="color:#8F9693">Бригадир · Новосибирск</div>
    <h2 style="margin-top:16px">Денис<br>Артеменко</h2>
@@ -489,6 +504,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
   <form class="calc" id="calcForm" novalidate>
    <div>
     <div class="f-grid">
+     <div class="calc-group">Помещение</div>
      <div>
       <label for="obj">Тип объекта</label>
       <select id="obj">
@@ -505,6 +521,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
       <label for="area">Площадь, м²</label>
       <input id="area" type="number" required inputmode="numeric" min="10" max="2000" step="1" value="42">
      </div>
+     <div class="calc-group">Розетки и свет</div>
      <div>
       <label for="points">Розетки и выключатели, шт.</label>
       <input id="points" type="number" required inputmode="numeric" min="0" max="400" step="1" value="34">
@@ -513,6 +530,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
       <label for="lights">Светильники, шт.</label>
       <input id="lights" type="number" required inputmode="numeric" min="0" max="400" step="1" value="18">
      </div>
+     <div class="calc-group">Щит и стены</div>
      <div>
       <label for="modules">Щит</label>
       <select id="modules">
@@ -547,6 +565,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
     <div class="lbl">Ориентировочная стоимость работ</div>
     <div class="sum" id="sum">—</div>
     <small id="sub">без учёта материалов и оборудования</small>
+    <div id="cost-bar" aria-hidden="true"></div>
     <ul class="break" id="break"></ul>
 <p class="plan">Пришлите расчёт Денису для уточнения сметы. План квартиры прикрепите вручную в переписке.</p>
 <div id="send"><a class="btn" id="tgBtn" target="_blank" rel="noopener">Расчёт в Telegram</a>
@@ -777,7 +796,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
  </div>
 </section>
 
-<section>
+<section id="faq">
  <div class="wrap">
   <div class="sec-head">
    <div><div class="eyebrow">Вопросы</div><h2 style="margin-top:16px">До начала работ</h2></div>
@@ -874,7 +893,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
     cancelAnimationFrame(raf);cur=[0,0];text='';
     el('sum').textContent='Проверьте данные';
     el('sub').textContent=document.querySelector('label[for="'+invalid.id+'"]').textContent+' — '+invalid.validationMessage;
-    el('break').replaceChildren();return;
+    el('break').replaceChildren();el('cost-bar').replaceChildren();return;
   }
   var area=Math.max(10,+el('area').value||0);
   var pts=Math.max(0,+el('points').value||0);
@@ -898,8 +917,10 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
   var total=difference+wiring+points+light+shield+extra, hi=total*1.18;
   tweenSum(total,hi);
   el('sub').textContent='без материалов · '+F(area)+' м² · работы';
-  var ul=el('break');ul.innerHTML='';
-  parts.forEach(function(r){var li=document.createElement('li');li.innerHTML='<span>'+r[0]+'</span><b>'+F(r[1])+' ₽</b>';ul.appendChild(li);});
+  var ul=el('break');ul.innerHTML='';var bar=el('cost-bar');bar.replaceChildren();
+  parts.forEach(function(r,i){var li=document.createElement('li');li.innerHTML='<span>'+r[0]+'</span><b>'+F(r[1])+' ₽</b>';var swatch=document.createElement('span');
+    var ink=['#01e7ca','#F54801','#fff','#71aee3','#feb794','#019f91','#b5f9ee','#7b85c9','#ffcdae','#bfd1ff','#789890'][i%11];
+    li.style.setProperty('--swatch',ink);swatch.style.backgroundColor=ink;swatch.style.flexGrow=r[1];bar.append(swatch);ul.appendChild(li);});
   text=['Здравствуйте, Денис! Прошу уточнить смету.',el('obj').selectedOptions[0].text+', '+area+' м²','Стены — '+el('walls').selectedOptions[0].text,mod?'':'Без сборки щита',...parts.map(r=>r[0]+' — '+F(r[1])+' ₽'),extra?'':'Без дополнительных работ','Работа без материалов и выезда — '+F(total)+'–'+F(hi)+' ₽'].filter(Boolean).join('\n');
   el('tgBtn').href='https://t.me/+79513669105?text='+encodeURIComponent(text);
   el('waBtn').href='https://wa.me/79513669105?text='+encodeURIComponent(text);
@@ -956,5 +977,7 @@ var p=v.play();if(p&&p.catch)p.catch(function(){});})();
 <script src="assets/catalog.js"></script>
 <script src="assets/goals.js"></script>
 <script src="assets/request.js"></script>
+<script src="assets/home-design.js"></script>
+<script src="assets/plan.js"></script>
 </body>
 </html>

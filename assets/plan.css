@@ -1,0 +1,33 @@
+/* Блок «Сколько стоит»: условная планировка + список типов квартир */
+:root{--nv0:#000131;--nv1:#00205B;--nv2:#054380;--tl:#01E7CA;--or:#F54801}
+#from .fp{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:0;margin-top:40px;border:1px solid #00205B33;border-radius:6px;overflow:hidden;background:#fff}
+#from .fp-board{background:var(--nv1);color:#fff;padding:20px 22px 18px;display:flex;flex-direction:column;min-width:0;background-image:linear-gradient(#01e7ca12 1px,transparent 1px),linear-gradient(90deg,#01e7ca12 1px,transparent 1px);background-size:24px 24px}
+#from .fp-ident{display:flex;justify-content:space-between;gap:12px;font:700 12px/1.3 ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--tl);border-bottom:1px solid #01e7ca55;padding-bottom:10px}
+#from .fp-ident b{color:#fff}
+#from .fp-drawing{flex:1;display:grid;place-items:center;padding:18px 0;min-height:260px}
+#from .fp-drawing svg{width:100%;height:auto;max-height:430px;display:block}
+#from .fp-pulse{fill:#01e7ca22;stroke:none;animation:fpp 2.6s ease-in-out infinite;animation-delay:var(--delay)}
+@keyframes fpp{50%{opacity:.25}}
+#from .fp-key{display:flex;gap:22px;flex-wrap:wrap;font-size:13px;color:#cfe3f5;border-top:1px solid #ffffff22;padding-top:10px}
+#from .fp-key span::before{content:"";display:inline-block;width:12px;height:10px;border:2px solid var(--tl);border-radius:3px;margin-right:8px;vertical-align:-1px}
+#from .fp-key span+span::before{border-radius:50%;width:12px}
+#from .fp-menu{display:flex;flex-direction:column;background:#fff;min-width:0}
+#from .fromgrid{display:flex;flex-direction:column;gap:0;margin:0;flex:1}
+#from .fromgrid a{flex-direction:row;align-items:baseline;justify-content:space-between;gap:12px;border:0;border-bottom:1px solid #00205B1f;border-radius:0;padding:20px 24px;background:#fff;min-height:64px;transform:none;position:relative}
+#from .fromgrid a::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--or);transform:scaleY(0);transition:transform .2s}
+#from .fromgrid a[aria-pressed=true]{background:#e6fffb}
+#from .fromgrid a[aria-pressed=true]::before{transform:none}
+#from .fromgrid a:hover{background:#f2fffd;border-color:#00205B1f}
+#from .fromgrid span{font-size:17px;font-weight:700;color:var(--nv0)}
+#from .fromgrid b{font-size:clamp(20px,2vw,26px);letter-spacing:-.03em;color:var(--nv0);white-space:nowrap}
+#from .fp-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:18px 24px 6px;color:var(--nv2);font-size:14px;font-weight:700}
+#from .fp-foot b{font-size:20px;color:var(--nv0)}
+#from .fp-next{display:flex;justify-content:center;align-items:center;gap:10px;margin:12px 24px 22px;padding:16px;background:var(--or);color:var(--nv0);font-weight:800;border-radius:6px;transition:.2s}
+#from .fp-next:hover{background:#ff6428}
+@media(max-width:900px){
+ #from .fp{grid-template-columns:minmax(0,1fr)}
+ #from .fp-drawing{min-height:200px}
+ #from .fp-drawing svg{max-height:300px}
+ #from .fromgrid a{padding:16px 18px}
+ #from .fp-foot{padding-inline:18px}#from .fp-next{margin-inline:18px}
+}
