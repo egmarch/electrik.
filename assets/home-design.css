@@ -320,3 +320,8 @@ main>section:not(.hero) .sec-head p,main>section:not(.hero) .note,#from p,#proce
 /* молочные карточки: бумага/известь + мягкий свет сверху */
 #from .fp,#from .fp-menu,#from .fromgrid a,#reviews .opinion:not(:first-child),#calc .calc,#guides .story:not(:first-child){background-image:linear-gradient(180deg,#ffffff88,transparent 60%),var(--t-paper);background-size:auto,260px 260px}
 #from .fromgrid a[aria-pressed=true]{background-image:none}
+
+/* обложки малых карточек «Советов»: нужная четверть спрайта заполняет всю высоту */
+#guides .story:not(:first-child) .story-pic img{height:200%;width:auto;top:0;left:0;right:auto;transform:none}
+#guides .story:not(:first-child) .story-pic.flat img,#guides .story:not(:first-child) .story-pic.kitchen img{transform:translateY(-50%)}
+#guides .story:not(:first-child) .story-pic.cost img,#guides .story:not(:first-child) .story-pic.kitchen img{left:auto;right:0}
