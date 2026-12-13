@@ -347,6 +347,8 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 </style>
 <link rel="stylesheet" href="assets/revision.css">
 <link rel="stylesheet" href="assets/opinions.css">
+<link rel="stylesheet" href="assets/request.css">
+<link rel="stylesheet" href="assets/stories.css">
 </head>
 <body>
 <a class="skip" href="#main">К содержимому</a>
@@ -387,6 +389,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <a class="btn ghost" href="#projects">Смотреть объекты</a>
    </div>
+   <a class="brief-link" data-request href="#contacts">Получить смету по плану →</a>
   </div>
   <div class="hero-art">
    <img src="assets/img/hero-470.webp" srcset="assets/img/hero-470.webp 470w, assets/img/hero-880.webp 880w" sizes="(max-width:760px) 92vw, 470px" width="470" height="626" alt="Электромонтажник у щита, иллюстрация" fetchpriority="high">
@@ -481,6 +484,8 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
    <p>Ориентир по стоимости работ без материалов. В полях приведён пример. Введите свои размеры и количество точек. Смету по проекту или после осмотра подготовлю бесплатно.</p>
   </div>
 
+  <div class="calc-choices"><a class="brief-link" href="podbor/">Подобрать электрику для квартиры →</a>
+<a class="brief-link" data-request href="#contacts">Обсудить план без расчёта →</a></div>
   <form class="calc" id="calcForm" novalidate>
    <div>
     <div class="f-grid">
@@ -565,6 +570,8 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 <a href="partneram/">Дизайнерам и прорабам ↗</a>
 <a href="vyezd/">Выезд по городу и области ↗</a>
 <a href="pamyatka/">Памятка новосёлу ↗</a>
+<a href="podbor/">Подобрать комплектацию ↗</a>
+<a href="sovety/">Советы перед ремонтом ↗</a>
 </div></div>
  <div class="wrap">
   <div class="sec-head">
@@ -588,6 +595,23 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
  </div>
 </section>
 
+<section id="guides" class="wrap">
+ <div class="eyebrow">Советы бригадира</div>
+ <div class="story-head"><h2>До начала ремонта</h2><a href="sovety/">Все материалы →</a></div>
+ <div class="stories"><a href="27-oshibok/" class="story">
+<div class="story-pic bed"><img src="assets/img/guides.webp" loading="lazy" decoding="async" alt="" width="1536" height="1024"><span>Планировка</span></div>
+<div class="story-body"><h3>27 ошибок при планировании электрики</h3><p>Как привязать розетки, бра и выключатели к мебели. Внутри — совет Дениса и памятка для печати.</p><strong>Читать и скачать PDF <i aria-hidden="true">↗</i></strong></div></a>
+<a href="kogda-zvat/" class="story">
+<div class="story-pic flat"><img src="assets/img/guides.webp" loading="lazy" decoding="async" alt="" width="1536" height="1024"><span>Новостройка</span></div>
+<div class="story-body"><h3>Когда приглашать электрика</h3><p>Что подготовить до получения ключей и как согласовать разметку с мебельщиком и отделочниками.</p><strong>Посмотреть этапы <i aria-hidden="true">↗</i></strong></div></a>
+<a href="proverka-smety/" class="story">
+<div class="story-pic cost"><img src="assets/img/guides.webp" loading="lazy" decoding="async" alt="" width="1536" height="1024"><span>Бюджет</span></div>
+<div class="story-body"><h3>Как сравнить две сметы</h3><p>Разбираем, почему предложение на 65 000 ₽ может оказаться дороже варианта за 72 000 ₽.</p><strong>Разобрать пример <i aria-hidden="true">↗</i></strong></div></a>
+<a href="plan-kuhni/" class="story">
+<div class="story-pic kitchen"><img src="assets/img/guides.webp" loading="lazy" decoding="async" alt="" width="1536" height="1024"><span>Кухня</span></div>
+<div class="story-body"><h3>Где нужны розетки на кухне</h3><p>От духовки и СВЧ до кофемашины. Составляем список техники и сверяем его с чертежом гарнитура.</p><strong>Пройти по списку <i aria-hidden="true">↗</i></strong></div></a>
+</div>
+</section>
 <section id="terms">
  <div class="wrap">
   <div class="eyebrow">Условия работы</div>
@@ -636,7 +660,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
 <h3>Как сравнить две сметы</h3>
 <p>Введите суммы по шести статьям расходов и посмотрите, на сколько отличаются предложения.</p>
 <p>Проверьте, где указаны материалы, монтаж щита и установка розеток после отделки. Если в одной смете есть только черновой этап, запросите стоимость чистового отдельно.</p>
-<a class="compare" href="stoimost/#compare">Сравнить предложения по этапам →</a><a class="btn" href="#contacts">Получить смету для своей квартиры</a></div>
+<a class="compare" href="stoimost/#compare">Сравнить предложения по этапам →</a><a class="btn" data-request href="#contacts">Получить смету для своей квартиры</a></div>
   <div class="price-find">
 <label for="lookup">Найти работу в прайсе</label>
 <input id="lookup" type="search" placeholder="Например, розетка, люстра или щит" autocomplete="off">
@@ -781,6 +805,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px
   <div>
    <h2>Обсудим<br>ваш объект?</h2>
    <p>Пришлите план квартиры, дизайн-проект или просто опишите задачу. Посмотрю объём, предложу решения и подготовлю смету — бесплатно.</p>
+   <a class="btn" href="#contacts" data-request>Подготовить сообщение</a>
   </div>
   <div class="contact-box">
 
@@ -930,5 +955,6 @@ var p=v.play();if(p&&p.catch)p.catch(function(){});})();
 </script>
 <script src="assets/catalog.js"></script>
 <script src="assets/goals.js"></script>
+<script src="assets/request.js"></script>
 </body>
 </html>

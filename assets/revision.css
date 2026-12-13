@@ -85,3 +85,7 @@
 .conditions p{color:#d5d9db;margin-top:8px}
 .qa p a{color:#144eb9;text-decoration:underline}
 @media(max-width:760px){.conditions{grid-template-columns:1fr;gap:16px}}
+
+#guides{padding-top:0}
+.calc-choices{display:flex;flex-wrap:wrap;gap:0 32px}
+@media(max-width:820px){}

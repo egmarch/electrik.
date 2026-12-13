@@ -1,0 +1,36 @@
+.journal{width:min(90%,1100px)}
+.story-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 30px}
+.story-head h2{margin:0!important}
+.story-head a{color:#174eb7;font-weight:700}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-block:30px}
+.story{display:grid;grid-template-rows:auto 1fr;border:1px solid #1112;background:#fff;color:#151919;border-radius:22px;overflow:hidden;text-decoration:none;transition:box-shadow .25s}
+.story:hover,.story:focus-visible{box-shadow:0 12px 30px #18283a19;text-decoration:none}
+.story-pic{aspect-ratio:2.1;position:relative;overflow:hidden;background:#272c2f}
+.story-pic img{position:absolute;display:block;width:201%;height:auto;max-width:none;transform:translateY(-50%);left:0;top:50%;pointer-events:none}
+.story-pic.bed img,.story-pic.cost img{transform:translateY(-25%)}
+.story-pic.flat img,.story-pic.kitchen img{transform:translateY(-75%)}
+.story-pic.cost img,.story-pic.kitchen img{left:auto;right:0}
+.story-pic span{position:absolute;left:18px;top:16px;background:#131819ed;color:white;border-radius:30px;padding:7px 14px;font-size:13px;font-weight:700}
+.story-body{display:flex;flex-direction:column;align-items:start;padding:clamp(20px,2.4vw,32px);gap:14px}
+.story-body h3{margin:0;line-height:1.15;font-size:clamp(23px,2.2vw,32px);letter-spacing:-.04em}
+.story-body p{margin:0 0 6px;font-size:16px;color:#535d63;font-weight:500;line-height:1.55}
+.story-body strong{color:#124ebc;font-size:16px;display:flex;align-items:center;gap:12px;margin-top:auto}
+.story-body i{font-style:normal;font-size:20px}
+.story:first-child{background:#121719;color:#fff}
+.story:first-child p{color:#d4dadb}
+.story:first-child strong{color:#ffdc50}
+.story:first-child .story-pic span{background:#ffdc50;color:#15191a}
+main>.story-pic{border-radius:20px}
+main>.byline{font-size:13px;color:#50585b;margin:10px 0 28px}
+.measure{padding:20px;background:#fff;border-radius:16px}
+.measure p:last-child{margin-bottom:0}
+.measure table{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.measure th:first-child{width:37%}
+.measure tbody tr:last-child{background:#fff0aa;font-weight:800}
+.more-guides{margin-top:42px}
+@media(max-width:700px){
+  .stories{grid-template-columns:minmax(0,1fr);gap:18px}
+  .story-pic{aspect-ratio:1.65}
+  .measure{padding:12px}
+  .measure table{font-size:14px}
+}

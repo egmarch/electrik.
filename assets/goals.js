@@ -12,6 +12,12 @@
   document.addEventListener('click', e => {
     const a = e.target.closest('a,button');
     if (!a) return;
+    if (a.hasAttribute('data-request')) goal('request_open');
+    if (a.classList.contains('copy-request')) goal('request_copy_click');
+    if (a.dataset.channel && a.closest('dialog')?.querySelector('#size')?.validity.valid) {
+      goal('request_'+a.dataset.channel+'_click');
+      goal(a.dataset.channel+'_click');
+    }
     if (a.id === 'callbackTg' || a.id === 'callbackWa') goal('callback_click');
     if (a.id === 'copy') goal('calc_copy_click');
     if (a.id === 'tgBtn' || a.id === 'waBtn') goal('calc_share_click');

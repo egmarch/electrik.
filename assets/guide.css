@@ -27,3 +27,16 @@ aside{border-left:5px solid #f6c91f;background:white;padding:18px;margin:32px 0}
 .related{margin-top:42px;display:flex;flex-wrap:wrap;gap:12px}
 .related a{font-size:15px;padding:12px 16px;border:1px solid #d6dcdf;border-radius:12px;background:white}
 .related+footer{margin-top:24px}
+.room-list{background:#fff;border-radius:20px;padding:clamp(16px,4vw,32px);margin-top:32px}
+.room-list h2{margin-top:0}
+.room-list fieldset{margin:18px 0;padding:0;border:0;min-width:0}
+.room-list legend{font-weight:800;margin-bottom:8px}
+.room-list label{border-top:1px solid #eee;display:flex;align-items:center;gap:12px;padding:11px 0;font-size:16px;cursor:pointer}
+.room-list input{width:22px;height:22px;accent-color:#175bde;flex:none;margin:0;padding:0;appearance:auto}
+.room-list label:has(:checked){color:#154db4;font-weight:700}
+.room-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:15px}
+
+.partner-note{background:white;border-radius:18px;padding:clamp(16px,4vw,32px);margin:30px 0}
+.partner-note h2{margin-top:0}
+.partner-note label{display:block;font-size:16px;font-weight:700;margin-bottom:16px}
+.partner-note input,.partner-note select{display:block;box-sizing:border-box;width:100%;margin-top:5px;border:1px solid #bec6ca;border-radius:8px;padding:12px;background:white;color:#141819;font:500 16px M,system-ui}
