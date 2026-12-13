@@ -30,5 +30,5 @@
       observer.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('#projects,#estimate').forEach(el=>observer.observe(el));
+  document.querySelectorAll('#projects,#estimate,#reviews').forEach(el=>observer.observe(el));
 })();

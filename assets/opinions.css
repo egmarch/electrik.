@@ -1,0 +1,25 @@
+.opinions-page{width:min(90%,1170px)}
+.opinions-page h1{max-width:880px}
+.opinions-page>p{max-width:730px;font-size:16px;color:#535c64}
+.opinion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:32px 0}
+.opinion{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:clamp(20px,2vw,30px);border:1px solid #e2e4e0;background:white;border-radius:20px;box-shadow:0 6px 20px #11131505}
+.opinion figcaption,.av-score,.review-actions{display:flex;align-items:center;gap:14px}
+.opinion figcaption>span{display:grid;place-items:center;width:44px;height:44px;color:#174da9;background:#e4eeff;border-radius:50%;font-weight:800}
+.opinion:nth-child(3n+2) figcaption>span{background:#ffefb5;color:#63470f}
+.opinion:nth-child(3n+3) figcaption>span{background:#d6f5ea;color:#07543b}
+.opinion figcaption b{font-size:17px}
+.opinion small{display:block;color:#596467;font-size:13px;font-weight:500}
+.stars{color:#ed9d04;letter-spacing:2px;line-height:1;font-size:19px}
+.opinion .stars{margin:22px 0 12px}
+.opinion blockquote{margin:0;font:500 16px/1.58 M,system-ui,sans-serif;overflow-wrap:anywhere}
+.av-score{width:fit-content;background:#121619;color:white;padding:16px 21px;border-radius:18px;font-size:14px;line-height:1.55;font-weight:700}
+.av-score b{font-size:40px;line-height:1;letter-spacing:-.05em}
+.av-score .stars{color:#ffd84d}
+.review-actions{flex-wrap:wrap;gap:20px 30px}
+.review-actions a:last-child,.coming a{color:#174fbb;font-weight:700}
+.coming a{color:#a5cdff}
+.review-actions a:last-child:hover,.coming a:hover{text-decoration:underline}
+.av-score:hover{background:#213454}
+.opinion-grid .opinion:has(blockquote):last-child:nth-child(3n+1){grid-column:1/-1}
+@media(max-width:950px){.opinion-grid{grid-template-columns:1fr 1fr}.opinion-grid .opinion:last-child:nth-child(odd){grid-column:1/-1}.opinion-grid .opinion:last-child:nth-child(even){grid-column:auto}}
+@media(max-width:650px){.opinion-grid{grid-template-columns:1fr;gap:12px;margin:24px 0}.opinion figcaption{gap:10px}.av-score{padding:14px 16px}.opinion .stars{margin:16px 0 10px}}
