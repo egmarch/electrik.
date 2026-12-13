@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Стоимость электрики в квартире — Новосибирск | Денис Артеменко</title>
+<meta name="description" content="При сравнении двух смет проверьте, одинаково ли посчитаны точки, щит и возвращение на чистовой этап. Попросите разделить стоимость работ и материалов.">
+<link rel="canonical" href="https://xn---54-qddplbe1ct1j.xn--p1ai/stoimost/">
+<link rel="stylesheet" href="../assets/guide.css">
+</head><body>
+<header><a href="../index.html">← Денис Артеменко</a><a href="tel:+79513669105">+7 951 366-91-05</a></header>
+<main><small>Электромонтаж · Новосибирск и область</small>
+<h1>Стоимость электрики в квартире</h1>
+<p>При сравнении двух смет проверьте, одинаково ли посчитаны точки, щит и возвращение на чистовой этап. Попросите разделить стоимость работ и материалов.</p>
+<a class="action" href="../index.html#contacts">Обсудить с Денисом</a>
+<h2>Стартовые цены без материалов</h2><p>Студия — от 27 500 ₽, одна комната — от 37 500 ₽, две — от 52 500 ₽, три — от 70 000 ₽, четыре — от 87 500 ₽. Для оценки с учётом точек, стен и щита <a href="../index.html#calc">откройте калькулятор</a>.</p><h2>Что меняет сумму</h2><p>При одной площади в квартире с отдельными рабочими местами и подсветкой может оказаться больше точек. Штробление зависит от материала стен, а демонтаж — от длины старых линий.</p>
+<h2>Какие данные нужны</h2><p>Пришлите план, площадь, перечень бытовой техники и желаемую дату начала. Для предварительного расчёта можно использовать план от застройщика.</p>
+<section id="compare"><h2>Сравните две сметы</h2><p>Внесите суммы в рублях. Если работа уже включена в другую строку, поставьте 0. Оставьте неизвестные суммы пустыми. Данные не сохраняются.</p>
+<table><thead><tr><th>Расходы</th><th>А</th><th>Б</th></tr></thead><tbody><tr><th scope="row">Подготовка стен и демонтаж</th><td><input aria-label="Подготовка стен и демонтаж, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Подготовка стен и демонтаж, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+<tr><th scope="row">Проводка и подрозетники</th><td><input aria-label="Проводка и подрозетники, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Проводка и подрозетники, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+<tr><th scope="row">Щит и его монтаж</th><td><input aria-label="Щит и его монтаж, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Щит и его монтаж, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+<tr><th scope="row">Розетки, свет и чистовой монтаж</th><td><input aria-label="Розетки, свет и чистовой монтаж, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Розетки, свет и чистовой монтаж, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+<tr><th scope="row">Материалы и доставка</th><td><input aria-label="Материалы и доставка, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Материалы и доставка, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+<tr><th scope="row">Выезд и другие расходы</th><td><input aria-label="Выезд и другие расходы, смета А" inputmode="decimal" type="number" step="0.01" min="0"></td><td><input aria-label="Выезд и другие расходы, смета Б" inputmode="decimal" type="number" step="0.01" min="0"></td></tr>
+</tbody></table>
+<output aria-live="polite"></output></section>
+<script>
+const table=document.querySelector('table');
+function compare(){
+ const totals=[0,0],missing=[0,0];
+ for(const row of table.tBodies[0].rows){
+   row.querySelectorAll('input').forEach((input,i)=>{
+     if(!input.value || !input.validity.valid) missing[i]++;
+     else totals[i]+=Math.round(input.valueAsNumber*100);
+   });
+ }
+ const money=v=>(v/100).toLocaleString('ru-RU')+' ₽';
+ document.querySelector('output').textContent='А — '+money(totals[0])+' · Б — '+money(totals[1])+
+ (missing.some(Boolean)?'. Проверьте незаполненные или некорректные поля ('+(missing[0]+missing[1])+').':'. Разница — '+money(Math.abs(totals[0]-totals[1]))+'.');
+}
+table.addEventListener('input',compare);compare();
+</script>
+<aside><strong>Оплата после выполнения работ</strong><br>Гарантия от 2 до 15 лет в зависимости от вида работ. <a href="../index.html#terms">Условия монтажа →</a></aside>
+<div class="next"><a href="../index.html#calc">Рассчитать стоимость →</a><a href="../index.html#contacts">Отправить план →</a></div>
+<footer><a href="../index.html#price">Прайс</a><a href="../index.html#projects">Объекты</a><a href="../index.html#services">Все услуги</a></footer>
+</main><script src="../assets/goals.js"></script></body></html>
