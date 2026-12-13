@@ -245,3 +245,7 @@ html:has(dialog.lb[open]){overflow:hidden}
 }
 .calc-jump{display:none;align-items:center;justify-content:center;margin:20px 0 0;padding:15px;background:var(--nv0);color:#fff;border-radius:6px;font-weight:800}
 .calc-jump b{color:var(--tl);margin-left:8px}
+
+.about-photo{margin:0;border:1px solid #01e7ca55;background:var(--nv0);padding:10px;align-self:start;max-width:480px;justify-self:center;width:100%}
+.about-photo img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;object-position:top}
+@media(max-width:1020px){.about-photo{max-width:380px;justify-self:start}}
